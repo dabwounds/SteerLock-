@@ -1,0 +1,6 @@
+{
+  "name": "SteerLock",
+  "description": "Look up steering wheel lock behavior across vehicle manufacturers, models, and years when the ignition is turned off.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
